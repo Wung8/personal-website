@@ -194,16 +194,14 @@ export default {
             />
           </Group>
           <Group caption="10/14/25 The discovery of the spike-circle technique, later perfected.">
-            <div className="post-clips">
-              <PostClip src={spikeCircle} alt="A player surrounding an enemy with spikes" aspectRatio="16 / 9" controls />
-              <PostClip src={spikeCircle2} alt="Another spike circle trapping a player" aspectRatio="16 / 9" controls />
+            <div className="post-clips post-clips--three">
+              <PostClip src={spikeCircle} alt="A player surrounding an enemy with spikes" controls />
+              <PostClip src={spikeCircle2} alt="Another spike circle trapping a player" controls />
+              <PostClip src={earlyDefense2} alt="Bots defending a base surrounded by spikes" controls />
             </div>
           </Group>
           <Group caption="10/15/25 Early base defense logic.">
-            <div className="post-clips">
-              <PostClip src={earlyDefense} alt="Bots defending their base from attackers" aspectRatio="16 / 9" controls />
-              <PostClip src={earlyDefense2} alt="Bots defending a base surrounded by spikes" aspectRatio="16 / 9" controls />
-            </div>
+            <PostClip src={earlyDefense} alt="Bots defending their base from attackers" aspectRatio="16 / 9" controls />
           </Group>
           <Group caption="10/29/25 Added sound.">
             <div className="post-clips">
