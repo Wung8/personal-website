@@ -10,7 +10,6 @@
 export const navLinks = [
   { label: 'Projects', href: '/#projects' },
   { label: 'Resume', href: '/#resume' },
-  { label: 'Teaching', href: '/#teaching' },
   { label: 'Art', href: '/#art' },
 ]
 
@@ -74,8 +73,8 @@ export const resume = {
 export const projects = [
   {
     title: 'Reinforcement Learning Library',
-    description: 'RL library implementing PPO and its implementation details from Pytorch.',
-    year: 2024,
+    description: 'PPO implemented from scratch in PyTorch, including the implementation details the paper leaves out.',
+    year: 2023,
     image: '/images/projects/reinforcement-learning.png',
     slug: 'reinforcement-learning',
   },
@@ -120,16 +119,10 @@ export const projects = [
     href: 'https://github.com/Wung8/Reversi-and-Connect4-AI/tree/main',
   },
   {
-    title: 'The Marshallow Test',
+    title: 'The Marshmallow Test',
     description: 'Interactive website covering the marshmallow test and misconceptions.',
     year: 2026,
     image: '/images/projects/marshmallow-test.png',
-  },
-  {
-    title: 'The Evolution of Trust',
-    description: 'Visualization of the evolution of trust and multiple stable equilibria.',
-    year: 2023,
-    image: '/images/projects/evolution-of-trust.png',
   },
   {
     title: 'More Keyboard Shortcuts',

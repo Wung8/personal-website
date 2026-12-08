@@ -39,7 +39,7 @@ import initWeights from './code/init-weights.py?raw'
 
 export default {
   title: 'Reinforcement Learning Library',
-  subtitle: 'RL library implementing PPO and its implementation details from PyTorch',
+  subtitle: 'PPO implemented from scratch in PyTorch, including the implementation details the paper leaves out',
   tags: ['PyTorch', 'NumPy', 'PPO', 'LSTM', 'Multiprocessing', 'Gymnasium'],
   links: [{ label: 'Github', href: 'https://github.com/Wung8/Reinforcement-Learning' }],
   hero: {
